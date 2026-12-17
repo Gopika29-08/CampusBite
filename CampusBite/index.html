@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b2c">
+  <meta name="description" content="CampusBite - order fresh campus food online.">
+  <title>CampusBite — Campus Canteen</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-icon">CB</span><span>campus<span class="brand-accent">bite</span><small>YOUR CAMPUS FOOD HUB</small></span></a>
+    <nav><a class="active" href="#menu">Menu</a><a href="#how">How it works</a></nav>
+    <div class="header-right"><span class="open-status"><i></i> Canteen open</span><button class="cart-top" id="cart-top">🛒 <span id="top-count">0</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="pill"><span>✦</span> FRESHLY MADE ON CAMPUS</div>
+        <h1>Good food.<br><em>No long queues.</em></h1>
+        <p>Your favourite campus meals are just a few clicks away. Order ahead, skip the wait and enjoy your break.</p>
+        <a class="primary-btn" href="#menu">Explore the menu <span>↗</span></a>
+        <div class="hero-meta"><span>✦ Quick ordering</span><span>✦ Student friendly prices</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="sun-shape"></div><div class="food-emoji">🥗</div>
+        <div class="float-card rating">⭐ <b>Fresh every day</b><small>Made with care</small></div>
+        <div class="float-card delivery">⚡ <b>Easy pickup</b><small>At your canteen counter</small></div>
+      </div>
+      <div class="hero-number">01 <span>/ CAMPUS BITES</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-title"><div><span class="overline">MADE FOR YOUR BREAK</span><h2>Find your <em>favourite.</em></h2></div><span class="menu-caption">A little something for every craving.</span></div>
+      <div class="toolbar">
+        <div class="categories" id="categories">
+          <button class="category selected" data-category="All">All items</button>
+          <button class="category" data-category="Meals">🍛 Meals</button>
+          <button class="category" data-category="Snacks">🥪 Snacks</button>
+          <button class="category" data-category="Drinks">🥤 Drinks</button>
+        </div>
+        <label class="search">⌕ <input id="search" placeholder="Search the menu..." aria-label="Search menu"></label>
+      </div>
+      <div class="food-grid" id="food-grid"></div>
+    </section>
+
+    <section class="how" id="how">
+      <div><span class="overline">LUNCH BREAK, SORTED</span><h2>Three steps.<br><em>Zero queue.</em></h2></div>
+      <div class="step"><span>01</span><b>Choose your food</b><p>Browse the menu and pick what you're craving.</p></div>
+      <div class="step"><span>02</span><b>Add to your cart</b><p>Review your items and see the total instantly.</p></div>
+      <div class="step"><span>03</span><b>Place your order</b><p>Submit your demo order and collect at the counter.</p></div>
+    </section>
+
+    <footer><div class="brand footer-brand"><span class="brand-icon">CB</span><span>campus<span class="brand-accent">bite</span><small>YOUR CAMPUS FOOD HUB</small></span></div><span>Made for campus life. © 2026 CampusBite</span></footer>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><span class="overline">YOUR SELECTION</span><h2>Your cart <span id="cart-count" class="count-badge">0</span></h2></div><button class="close" id="close-cart" aria-label="Close cart">×</button></div>
+    <div id="cart-items" class="cart-items"><div class="empty-cart"><span>🛍️</span><b>Your cart is waiting</b><p>Add something tasty from the menu.</p></div></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Subtotal</span><b id="subtotal">₹0</b></div><div class="total-line muted"><span>Pickup</span><span>At canteen counter</span></div><button id="place-order" class="checkout">Place my order <span>→</span></button><small>Demo only · No payment is collected.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
